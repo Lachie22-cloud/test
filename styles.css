@@ -1,0 +1,109 @@
+:root {
+  --bg: #0f172a;
+  --face: #f8fafc;
+  --face-inner: #ffffff;
+  --rim: #1e293b;
+  --tick: #334155;
+  --tick-major: #0f172a;
+  --numeral: #0f172a;
+  --hand: #0f172a;
+  --hand-second: #e11d48;
+  --pin: #0f172a;
+  --pin-dot: #e11d48;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at 50% 40%, #1e293b, var(--bg) 70%);
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.clock {
+  width: min(80vmin, 520px);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.45));
+}
+
+/* Face */
+.face {
+  fill: var(--rim);
+}
+
+.face-inner {
+  fill: var(--face-inner);
+}
+
+/* Ticks */
+.tick {
+  stroke: var(--tick);
+  stroke-width: 1;
+  stroke-linecap: round;
+}
+
+.tick.major {
+  stroke: var(--tick-major);
+  stroke-width: 2.25;
+}
+
+/* Numerals */
+.numeral {
+  fill: var(--numeral);
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+/* Hands */
+.hand {
+  stroke: var(--hand);
+  transform-box: fill-box;
+  transform-origin: 100px 100px;
+}
+
+.hand-hour {
+  stroke-width: 5;
+}
+
+.hand-minute {
+  stroke-width: 3.25;
+}
+
+.hand-second {
+  stroke: var(--hand-second);
+  stroke-width: 1.5;
+}
+
+/* Center pin */
+.pin {
+  fill: var(--pin);
+}
+
+.pin-dot {
+  fill: var(--pin-dot);
+}
